@@ -4,10 +4,10 @@ This page holds the official installers for **Snip**, the private screen studio 
 
 **Get Snip from [locel.in/downloads](https://locel.in/downloads/#snip).** The Download button there gives you the newest version straight from this page's Releases.
 
-- Each release has `SnipSetup.exe` and `SnipSetup.exe.sha256`, its SHA-256 checksum.
+- Each release has `locel-snip_setup.exe` and `locel-snip_setup.exe.sha256`, its SHA-256 checksum. Versions before 1.5.3 use the old name, `SnipSetup.exe`.
 - To check a download, run this in PowerShell in the folder you saved it to, and compare the result with the checksum:
   ```powershell
-  (Get-FileHash .\SnipSetup.exe -Algorithm SHA256).Hash
+  (Get-FileHash .\locel-snip_setup.exe -Algorithm SHA256).Hash
   ```
 - Snip's source code isn't published here. This repository only holds release files.
 
